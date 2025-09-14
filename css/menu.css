@@ -1,0 +1,24 @@
+.menu {
+    width: var(--width-menu);
+    float: left;
+    padding: 15px;
+    margin: 0px 30px;
+}
+
+.menu-title {
+    padding: 20px;
+    color: var(--color-dark-red);
+    font-family: var(--font-family-title);
+    font-size: 36px;
+}
+
+.li {
+    font-size: 24px;
+    margin: 0 40px;
+    padding: 10px 0;
+}
+
+.li:hover {
+    font-weight: bold;
+    text-decoration: underline;
+}

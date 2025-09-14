@@ -1,0 +1,15 @@
+@import url('https://fonts.googleapis.com/css2?family=Lobster&family=Lunasima&display=swap');
+
+:root {
+    --color-light-gray: #C8C7C8;
+    --color-dark-gray: #3F2222;
+    --color-dark-red: #7A2626;
+    --width-menu: 340px;
+    --width-main: 1450px;
+
+    --img-hover: 270px;
+
+    --font-family-title: "Lobster";
+    --font-family-paragraph: "Lunasima";
+}
+

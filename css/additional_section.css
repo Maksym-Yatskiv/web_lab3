@@ -1,0 +1,47 @@
+.additional-section {
+    margin-bottom: 100px;
+}
+
+.ol-items-center {
+    margin-top: 50px;
+    text-align: center;
+}
+.poster {
+    position: relative;
+    display: inline-block;
+    margin: 0 20px;
+}
+
+.poster img {
+    display: block;
+    width: 200px;
+    transition: all 0.3s ease;
+}
+
+.poster:hover img {
+    width: var(--img-hover);
+    opacity: 0.15;
+}
+
+.poster .caption {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    /*background: rgba(156, 156, 156, 0.6); /* semi-transparent background */
+    /* color: white;*/
+    font-size: 16px;
+    text-align: center;
+    padding: 10px;
+    opacity: 0;             /* hidden by default */
+    transition: opacity .3s ease;
+}
+
+.poster:hover .caption {
+    opacity: 1;             /* show on hover */
+}
+
+.poster-paragraph {
+    font-size: 16px;
+    text-align: left;
+}

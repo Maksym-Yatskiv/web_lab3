@@ -1,0 +1,11 @@
+.author {
+    position: relative;
+    z-index: 1;
+}
+
+.author-orkestr-picture {
+    width: 500px;
+    float: right;
+    margin: 0 0 0 10px;
+}
+

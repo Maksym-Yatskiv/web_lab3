@@ -1,0 +1,16 @@
+.main {
+    width: var(--width-main);
+    display: flex;
+    flex-flow: column;
+    /*float: right;*/
+}
+
+.main-title {
+    padding: 20px;
+    border-bottom: 1px solid var(--color-dark-gray);
+    text-align: center;
+    color: var(--color-dark-red);
+    font-family: var(--font-family-title);
+    font-size: 36px;
+}
+

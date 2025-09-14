@@ -1,0 +1,29 @@
+.news {
+    position: relative;
+    z-index: 1;
+}
+
+.news .news-right-picture::before {
+    width: 400px;
+    height: 300px;
+    top: 100px;
+    right: 50px;
+    content: "";
+    position: absolute;
+    background: url("../img/pictures.png") center/cover no-repeat;
+    opacity: 0.2;
+    z-index: -1;
+}
+
+.news .news-left-picture::before {
+    width: 400px;
+    height: 300px;
+    top: 200px;
+    left: 50px;
+    content: "";
+    position: absolute;
+    background: url("../img/teatr-festival.jpg") center/cover no-repeat;
+    opacity: 0.2;
+    z-index: -1;
+}
+
