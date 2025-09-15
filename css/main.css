@@ -2,7 +2,7 @@
     width: var(--width-main);
     display: flex;
     flex-flow: column;
-    /*float: right;*/
+    float: right;
 }
 
 .main-title {
